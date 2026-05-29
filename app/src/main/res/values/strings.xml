@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Wiki Overwatch</string>
+    <string name="btn_heroes">VER HÉROES</string>
+    <string name="btn_credits">CRÉDITOS</string>
+    <string name="filter_all">TODOS</string>
+    <string name="filter_tank">TANQUE</string>
+    <string name="filter_damage">DAÑO</string>
+    <string name="filter_support">APOYO</string>
+    <string name="filter_favorites">FAVORITOS</string>
+    <string name="label_origin">ORIGEN</string>
+    <string name="label_birthday">CUMPLEAÑOS</string>
+    <string name="label_age">EDAD</string>
+    <string name="label_role">ROL</string>
+    <string name="label_history">HISTORIA</string>
+    <string name="added_favorite">Agregado a favoritos ⭐</string>
+    <string name="removed_favorite">Eliminado de favoritos</string>
+    <string name="copyright">Overwatch © Blizzard Entertainment</string>
+</resources>

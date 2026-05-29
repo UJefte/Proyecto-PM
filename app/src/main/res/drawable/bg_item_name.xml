@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Fondo principal -->
+    <item>
+        <shape>
+            <solid android:color="#0D111A"/> <!-- Un tono más oscuro que la card -->
+        </shape>
+    </item>
+    <!-- Borde naranja superior para destacar -->
+    <item android:bottom="38dp">
+        <shape>
+            <solid android:color="@color/ow_orange"/>
+        </shape>
+    </item>
+</layer-list>

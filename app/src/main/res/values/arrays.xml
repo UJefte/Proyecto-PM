@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="opciones_orden">
+        <item>Nombre A → Z</item>
+        <item>Nombre Z → A</item>
+        <item>Edad (menor a mayor)</item>
+        <item>Edad (mayor a menor)</item>
+        <item>Origen (A → Z)</item>
+        <item>Origen (Z → A)</item>
+    </string-array>
+</resources>

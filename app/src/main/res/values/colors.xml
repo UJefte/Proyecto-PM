@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ow_bg_dark">#0A0E1A</color>
+    <color name="ow_bg_surface">#111827</color>
+    <color name="ow_bg_card">#1A2035</color>
+    <color name="ow_orange">#F99E1A</color>
+    <color name="ow_orange_dark">#D4820E</color>
+    <color name="ow_white">#FFFFFF</color>
+    <color name="ow_text_primary">#FFFFFF</color>
+    <color name="ow_text_secondary">#A0AEC0</color>
+    <color name="ow_text_muted">#4A5568</color>
+    <color name="ow_border">#2D3748</color>
+    <color name="ow_tank">#4299E1</color>
+    <color name="ow_damage">#FC8181</color>
+    <color name="ow_support">#68D391</color>
+    <color name="ow_gold_accent">#FFD700</color>
+</resources>

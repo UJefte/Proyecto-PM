@@ -1,0 +1,74 @@
+<resources>
+    <style name="Theme.WikiOverwatch"
+           parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ow_orange</item>
+        <item name="colorPrimaryVariant">@color/ow_orange_dark</item>
+        <item name="colorOnPrimary">@color/ow_white</item>
+        <item name="colorSurface">@color/ow_bg_surface</item>
+        <item name="colorOnSurface">@color/ow_text_primary</item>
+        <item name="android:windowBackground">@color/ow_bg_dark</item>
+        <item name="android:statusBarColor">@color/ow_bg_dark</item>
+        <item name="android:navigationBarColor">@color/ow_bg_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Forzar iconos de Toolbar a Blanco -->
+        <item name="actionBarTheme">@style/OwToolbarTheme</item>
+        <item name="android:editTextColor">@color/ow_white</item>
+        <item name="android:textColorHint">@color/ow_text_secondary</item>
+    </style>
+
+    <style name="OwToolbarTheme" parent="ThemeOverlay.AppCompat.Dark.ActionBar">
+        <item name="colorControlNormal">@color/ow_white</item>
+    </style>
+
+    <style name="OwSearchViewStyle" parent="Widget.AppCompat.SearchView">
+        <item name="android:textColorPrimary">@color/ow_white</item>
+        <item name="android:textColorSecondary">@color/ow_text_secondary</item>
+        <item name="android:editTextColor">@color/ow_white</item>
+        <item name="android:textColorHint">@color/ow_text_secondary</item>
+        <item name="colorControlNormal">@color/ow_white</item>
+    </style>
+
+    <!-- Estilo para Toolbar oscura -->
+    <style name="OwToolbar" parent="Widget.AppCompat.Toolbar">
+        <item name="android:background">@color/ow_bg_dark</item>
+        <item name="titleTextColor">@color/ow_white</item>
+        <item name="subtitleTextColor">@color/ow_text_secondary</item>
+    </style>
+
+    <!-- Estilo para CardView de héroes -->
+    <style name="HeroCard" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/ow_bg_card</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardCornerRadius">8dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/ow_border</item>
+    </style>
+
+    <!-- Estilo para botón principal naranja -->
+    <style name="OwButtonPrimary"
+           parent="Widget.MaterialComponents.Button">
+        <item name="android:backgroundTint">@color/ow_orange</item>
+        <item name="android:textColor">@color/ow_white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">6dp</item>
+        <item name="rippleColor">#80FFFFFF</item>
+    </style>
+
+    <!-- Estilo para botón outline naranja -->
+    <style name="OwButtonOutline"
+           parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textColor">@color/ow_orange</item>
+        <item name="strokeColor">@color/ow_orange</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="cornerRadius">6dp</item>
+        <item name="rippleColor">#30F99E1A</item>
+    </style>
+
+    <!-- Tema para el Splash sin ActionBar -->
+    <style name="Theme.WikiOverwatch.Splash"
+           parent="Theme.WikiOverwatch">
+        <item name="android:windowBackground">@color/ow_bg_dark</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>
